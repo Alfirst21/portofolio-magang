@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyek | Alesandra Firstya Putri</title>
+<meta name="description" content="Sistem Informasi Inventaris Laboratorium, salah satu proyek Alesandra saat mengikuti tes software.">
+<meta property="og:title" content="Proyek | Alesandra Firstya Putri">
+<meta property="og:description" content="Sistem Informasi Inventaris Laboratorium, salah satu proyek Alesandra saat mengikuti tes software.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<header class="site-header">
+<div class="wrap bar">
+<a class="brand" href="index.html">Alesandra Firstya Putri</a>
+<button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+<div class="menu" id="menu">
+<nav class="nav" aria-label="Navigasi utama"><a href="index.html">Beranda</a><a href="tentang.html">Tentang</a><a href="proyek.html" aria-current="page">Proyek</a><a href="pencapaian.html">Pencapaian</a><a href="kontak.html">Kontak</a></nav>
+<div class="tools">
+<button class="theme-btn" id="theme-btn" type="button">Mode gelap</button>
+<a class="btn primary small" href="assets/cv/CV_Alesandra_Firstya_Putri.pdf" target="_blank" rel="noopener">Lihat CV</a>
+</div>
+</div>
+</div>
+</header>
+<main>
+<div class="wrap">
+<div class="page-head"><span class="label">Proyek utama</span><h1>Sistem Informasi Inventaris Laboratorium</h1>
+<p>Salah satu proyek saya, dibuat saat mengikuti tes software (Seleksi Tahap 4, jalur Software Development Track). Aplikasi web dengan PHP dan MySQL untuk mengelola aset fisik laboratorium, menggantikan pencatatan manual.</p>
+<div class="actions" style="margin-top:24px"><a class="btn primary" href="https://github.com/Alfirst21/Proyek_Seleksi_Tahap4_TesSoftware_Alesandra" target="_blank" rel="noopener">Buka kode di GitHub</a></div></div>
+<div class="meta">
+<div><span class="label">Masalah</span><p>Barang lab tercatat manual, sulit dicari, dan status perbaikannya tidak terpantau.</p></div>
+<div><span class="label">Solusi</span><p>Pusat kendali untuk Admin Lab IR: data barang, lokasi rak, pemeliharaan, dan laporan.</p></div>
+<div><span class="label">Cakupan</span><p>6 modul, 6 tabel database, dan 13 file PHP.</p></div>
+</div>
+</div>
+<section><div class="wrap">
+<div class="sec-head"><span class="label">Tampilan aplikasi</span><h2>Enam bagian utama.</h2></div>
+<div class="gallery"><figure><img src="assets/img/dashboard.jpg" alt="Halaman Dashboard" width="1400" height="638" loading="lazy"><figcaption><b>Dashboard</b>Ringkasan aset real-time dan tabel inventaris dengan tombol lihat, ubah, dan hapus.</figcaption></figure><figure><img src="assets/img/master-data.jpg" alt="Halaman Master Data" width="1400" height="630" loading="lazy"><figcaption><b>Master Data</b>Mendaftarkan kategori barang dan memetakan lokasi penyimpanan di laboratorium.</figcaption></figure><figure><img src="assets/img/penerimaan-barang.jpg" alt="Halaman Penerimaan Barang" width="1400" height="634" loading="lazy"><figcaption><b>Penerimaan Barang</b>Formulir data barang masuk dengan unggah foto aset, tombol reset, dan tombol simpan.</figcaption></figure><figure><img src="assets/img/pemeliharaan.jpg" alt="Halaman Pemeliharaan" width="1400" height="611" loading="lazy"><figcaption><b>Pemeliharaan</b>Form lapor barang rusak dan tabel pemantauan barang yang sedang diperbaiki.</figcaption></figure><figure><img src="assets/img/laporan.jpg" alt="Halaman Laporan" width="1400" height="630" loading="lazy"><figcaption><b>Laporan</b>Rekap inventaris otomatis dengan tombol cetak untuk dokumen laporan.</figcaption></figure><figure><img src="assets/img/database.jpg" alt="Halaman Database MySQL" width="1283" height="558" loading="lazy"><figcaption><b>Database MySQL</b>Tabel categories, items, locations, pemeliharaan, transactions, dan users di phpMyAdmin.</figcaption></figure></div>
+</div></section>
+<section class="sec-top"><div class="wrap">
+<div class="sec-head"><span class="label">Fitur</span><h2>Apa yang bisa dilakukan admin.</h2></div>
+<div class="cards">
+<div class="card"><h3>Penerimaan dan manajemen barang</h3><p>Mencatat barang masuk (PC, kipas angin, meja, kabel) dengan foto, kategori, dan jumlah sisa stok fisik.</p></div>
+<div class="card"><h3>Pelacakan lokasi</h3><p>Memetakan letak persis setiap aset, misalnya Lemari A Rak 1 atau Lemari C Rak 3.</p></div>
+<div class="card"><h3>Pemeliharaan</h3><p>Melacak barang rusak atau dalam servis, lengkap dengan tanggal masuk dan keterangan kendala.</p></div>
+<div class="card"><h3>Laporan siap cetak</h3><p>Laporan inventaris real-time yang bisa dicetak atau disimpan sebagai PDF, termasuk jadwal maintenance.</p></div>
+</div></div></section>
+<section class="sec-top"><div class="wrap">
+<div class="sec-head"><span class="label">Teknologi</span><h2>Tools yang dipakai.</h2></div>
+<div class="tags" style="margin-bottom:24px"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">Bootstrap Icons</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">XAMPP</span><span class="tag">VS Code</span><span class="tag">phpMyAdmin</span></div>
+<p class="run">Dijalankan lokal dengan XAMPP: nyalakan Apache dan MySQL, lalu buka <code>http://localhost/lab_inventory</code>.</p>
+</div></section>
+<section class="sec-top"><div class="wrap"><div class="cta">
+<h2>Mari ngobrol soal kesempatan magang.</h2>
+<p>Saya terbuka untuk posisi magang di bidang software development dan web. Hubungi saya lewat LinkedIn atau lihat kode proyek saya di GitHub.</p>
+<div class="actions"><a class="btn primary" href="kontak.html">Hubungi saya</a><a class="btn" style="background:transparent;color:inherit;border-color:rgba(230,241,239,.4)" href="assets/cv/CV_Alesandra_Firstya_Putri.pdf" target="_blank" rel="noopener">Lihat CV</a></div>
+</div></div></section>
+</main>
+<footer class="site-footer">
+<div class="wrap"><span>&copy; <span id="year">2026</span> Alesandra Firstya Putri</span><span>Portofolio magang · Software Development</span></div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
